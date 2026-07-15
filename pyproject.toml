@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vidaracli"
+version = "1.0.0"
+description = "CLI utility for HLS stream extraction and metadata parsing."
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+    "requests",
+    "rich",
+    "ffmpeg-python",
+    "python-dotenv"
+]
+
+[project.scripts]
+vidara = "vidara.interface.cli:main"

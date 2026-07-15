@@ -1,0 +1,4 @@
+requests
+rich
+ffmpeg-python
+python-dotenv

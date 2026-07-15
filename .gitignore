@@ -1,0 +1,14 @@
+# Media Downloads
+*.mp4
+*.mkv
+*.ts
+
+# Python Artifacts
+__pycache__/
+*.pyc
+
+# Environments
+.env
+.venv
+env/
+venv/
